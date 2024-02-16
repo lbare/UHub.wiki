@@ -1,0 +1,1 @@
+This section highlights the steps taken for user discovery such as creating personas, use-cases, and creating an Instagram page (a manual implementation of our solution) to determine if there is an interest / demand for the apps concept.
