@@ -1,0 +1,29 @@
+This page highlights development updates throughout the various milestones to give an idea of how the features have progressed over time.
+
+## Milestone 1
+Milestone 1 - Release: https://github.com/lbare/UHub/releases/tag/milestone1
+
+### Features:
+User-facing Features:
+- Working map with pins for campus food outlets.
+- Menus and hours for select food outlets can be viewed.
+
+Technical Features:
+- React Native Frontend setup
+- Integration with Google Maps API
+- Firebase Backend/Database to store food and vendor information
+- Vendors pins shown on map
+- Browsable menu view
+- Build setup for iOS and Android
+
+Below are a few screenshots that showcase the features present in the Milestone 1 version of the app.
+
+<img src="https://github.com/lbare/UHub/assets/76759158/a976f377-16ac-4bab-830a-c5c51b2b27e8" height="800">
+<img src="https://github.com/lbare/UHub/assets/76759158/59311801-5e21-4b0b-9702-755d666bba8e" height="800">
+<img src="https://github.com/lbare/UHub/assets/76759158/7a4faa50-7a71-411e-98d5-170491541ae9" height="800">
+<img src="https://github.com/lbare/UHub/assets/76759158/20249e11-e209-444f-b041-989386665fde" height="800">
+<img src="https://github.com/lbare/UHub/assets/76759158/f7cdffef-7bee-4460-8c55-84593221f9d6" height="800">
+
+## Milestone 2
+
+Coming soon!
