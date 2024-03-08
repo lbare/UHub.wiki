@@ -26,4 +26,27 @@ Below are a few screenshots that showcase the features present in the Milestone 
 
 ## Milestone 2
 
-Coming soon!
+Milestone 2 - Release: [Coming Soon]
+
+### Features:
+User-facing Features:
+- Searchable menus (search every menu all at once)
+- More food vendors added to data
+- Refined UI with better usability and styling
+- Food vendor hours refined and shows live open/close status.
+- Product Page created for beta users to download the app and give feedback.
+
+Technical Features:
+- Improvement on data structure and classes
+- Improved UI
+- Product page creation and deployment
+- Released a build for iOS and Android
+
+Below are a few screenshots that showcase the features present in the Milestone 2 version of the app.
+
+<img src="https://github.com/lbare/UHub/assets/76759158/6ea641b4-dfef-4329-9f92-c76619eb83f6" height="800">
+<img src="https://github.com/lbare/UHub/assets/76759158/9c84715a-753b-41bc-a5cc-cab48154eeaf" height="800">
+<img src="https://github.com/lbare/UHub/assets/76759158/8dbcad51-883f-4886-83b6-22b82d738e03" height="800">
+<img src="https://github.com/lbare/UHub/assets/76759158/822673ba-706e-4de1-8252-b476006bc9f9" height="800">
+<img src="https://github.com/lbare/UHub/assets/76759158/a4b7f933-2784-463e-bdeb-9a4160865c0a" height="800">
+<img src="https://github.com/lbare/UHub/assets/76759158/0a7c2e06-fa48-4cff-9095-41c340a0250d" height="800">
