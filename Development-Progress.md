@@ -26,7 +26,7 @@ Below are a few screenshots that showcase the features present in the Milestone 
 
 ## Milestone 2
 
-Milestone 2 - Release: [Coming Soon]
+Milestone 2 - Release: https://github.com/lbare/UHub/releases/tag/milestone2
 
 ### Features:
 User-facing Features:
