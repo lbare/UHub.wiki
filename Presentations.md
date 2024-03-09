@@ -11,4 +11,5 @@ Below are links to our presentation slides for the various milestones.
 
 ## Milestone 2
 
-Coming Soon!
+[SENG 480A - Milestone 2 - UHub.pdf](https://github.com/lbare/UHub/files/14548018/SENG.480A.-.Milestone.2.-.UHub.pdf)
+
