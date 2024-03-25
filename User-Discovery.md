@@ -22,3 +22,12 @@ Taking advice from some feedback we received, we decided to test the value propo
 To determine the interest students in residence have for getting daily information on The Cove's rotating lunch, dinner, and soup menu, we started posting daily pictures of the Cove menu to Instagram. Team members went to The Cove daily near the start of lunchtime to gather pictures of the daily menu. To reach out to students, we followed many UVic students in the hope they would discover the account. Immediately, we received positive feedback through comments expressing their appreciation for us having shared the daily menu. From the students we've followed, we've had a conversion rate of about 40% of people that followed and showed interest in the account. This confirms to us that there is definitely a need for students to get easily accessible information on The Cove menu. We plan to further make use of this Instagram account in the future to collect further feedback from students, expose them to our app idea, and encourage user contributions.
 
 ![image](https://github.com/lbare/UHub/assets/76759158/ea560972-b5c4-47d4-a8ef-e0cc9189c9a2)
+
+## Talking to Potential Users
+Leading up to Milestone 2, we went to talk to students at Mystic Market during lunch hours. We were able to talk to 9 students chosen at random. We asked them about what are some common problems they face on campus both in general and related to food. We then talked a bit about the concept of having a platform that would centralize this hard to find information without trying to sell them on our specific solution. Generally, the feedback we got was enthusiastic towards our idea. We also realized that a lot of students bring up different needs. For our app we cannot implement all these different things but there were many valuable ideas brought up, some of which we have decided to implement.
+
+Below is a brief summary of our findings:
+- Students want to see the menu on campus but also would like to know what's good on the menu.
+- Being able to cycle through vendor menus should be fast and convenient (implemented in Milestone 2)
+- Locations of microwaves, restrooms (do they have feminine products in them?) printer stations, water fountain spots
+- Indicators that show how crowded a building or study area is.
