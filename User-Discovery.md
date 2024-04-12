@@ -2,10 +2,18 @@ This section highlights the steps taken for user discovery such as creating pers
 
 ## Personas
 
-**Devesh** - First Year UVic Student
+### Devesh
+First-year UVic Student looking to discover what is on offer on campus and finding things to eat with his dietary restrictions.
 
+![image (1)](https://github.com/lbare/UHub/assets/76759158/ff9a867d-a44a-4120-9bb9-9703225c17e0)
+
+Below is our initial version of the persona:
 ![image-3](https://github.com/lbare/UHub/assets/76759158/e0534509-7e07-4586-abb1-9d08e19a516c)
 
+### Katy
+Fourth-year student looking to share her recommendations with others and contribute to the campus community.
+
+![image](https://github.com/lbare/UHub/assets/76759158/53859189-7258-460e-8d19-bcf2e736fdbb)
 
 ## Use-Cases
 
