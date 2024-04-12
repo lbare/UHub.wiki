@@ -264,6 +264,190 @@ Fourth-year student looking to share her recommendations with others and contrib
   </tr>
 </table>
 
+### UC-1-5: Building-Based Menu Filtering
+
+<table>
+  <tr>
+    <td><b>Description:</b> Users can filter menu items available by selecting specific buildings on campus.</td>
+  </tr>
+  <tr>
+    <td><b>Pre-conditions:</b> N/A</td>
+  </tr>
+  <tr>
+    <td>
+      <b>Main Flow:</b>
+      <ol>
+        <li>User navigates to the "Search Bar" within the app.</li>
+        <li>User searches for the item they want (e.g Burger, Burritos)</li>
+        <li>User selects the building filter to display a list of buildings.</li>
+        <li>User chooses a building from the list to view the available food items in that specific location.</li>
+        <li>The app filters and displays the searched menu items available in the selected building.</li>
+        <li>User browses through the filtered list of food options and can see the price and vendor of each item.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Exception:</b>
+      <ol>
+        <li>If there are no suitable options available, the app shows the list of items as empty.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Post-conditions:</b>
+      <ol>
+        <li>The user discovers the food options available in a specific building on campus.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Alternative Flow(s):</b>
+      <ol>
+        <li>If the user cannot find suitable options, they can adjust their search criteria or explore other buildings on the platform.</li>
+        <li>The user can also use the arrows to browse through the different vendors in a particular building, without needing to go back to the map or search bar.</li>
+      </ol>
+    </td>
+  </tr>
+</table>
+
+### UC-1-6: Liking a Menu Item
+
+<table>
+  <tr>
+    <td><b>Description:</b> Users can like menu items by clicking a heart icon, which updates the number of likes displayed for each item, encouraging community feedback and interaction.</td>
+  </tr>
+  <tr>
+    <td><b>Pre-conditions:</b> The user is logged into the app.</td>
+  </tr>
+  <tr>
+    <td>
+      <b>Main Flow:</b>
+      <ol>
+        <li>User navigates to the vendor from the campus map.</li>
+        <li>User browses the menu items and finds one they like.</li>
+        <li>User clicks the heart icon next to the menu item to like it.</li>
+        <li>The app increments the like count for that item and updates the display in real-time.</li>
+        <li>User sees the updated number of likes as a confirmation of their interaction.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Exception:</b> N/A
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Post-conditions:</b>
+      <ol>
+        <li>The liked menu item shows an increased like count, reflecting the user's preference and potentially influencing other users' choices.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Alternative Flow(s):</b>
+      <ol>
+        <li>If the user tries to like an item without being logged in, the app takes them to the log in page.</li>
+      </ol>
+    </td>
+  </tr>
+</table>
+
+### UC-1-7: Submitting Feedback via Google Form
+
+<table>
+  <tr>
+    <td><b>Description:</b> Enables users to provide feedback on the app by filling out a Google Form, allowing developers to gather insights and improve the user experience.</td>
+  </tr>
+  <tr>
+    <td><b>Pre-conditions:</b> N/A</td>
+  </tr>
+  <tr>
+    <td>
+      <b>Main Flow:</b>
+      <ol>
+        <li>User clicks on the UHub icon located at the bottom right corner of the screen.</li>
+        <li>The user then clicks the "i" icon that appears in the corner of the screen.</li>
+        <li>An additional menu appears with the option "Send Feedback." The user selects this option.</li>
+        <li>The app directs the user to a Google Form in their web browser or in-app browser.</li>
+        <li>The user fills out the feedback form, answering the provided questions about their app experience.</li>
+        <li>After completing the form, the user clicks the "Submit" button.</li>
+        <li>The feedback is sent to the developers for review and potential action.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Exception:</b>
+      <ol>
+        <li>If there is an issue with loading the Google Form due to connectivity problems, the Google Form is not loaded until connectivity is restored. The user can return back to the app and continue using it.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Post-conditions:</b>
+      <ol>
+        <li>The developers receive the user's feedback, which may inform future updates and enhancements to the app.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Alternative Flow(s):</b> N/A
+    </td>
+  </tr>
+</table>
+
+### UC-1-8: Filtering Menu Items by time
+
+<table>
+  <tr>
+    <td><b>Description:</b> Users can filter the menu items displayed by their current availability using the "Open Now" filter to quickly find food options that are accessible at the moment.</td>
+  </tr>
+  <tr>
+    <td><b>Pre-conditions:</b> N/A</td>
+  </tr>
+  <tr>
+    <td>
+      <b>Main Flow:</b>
+      <ol>
+        <li>User opens the app and navigates to the search bar at the top of the screen.</li>
+        <li>The user types in the search bar to find a specific food item or category (e.g., "coffee," "sandwich").</li>
+        <li>A list of relevant food items appears based on the search query.</li>
+        <li>The user selects the "Open Now" filter from the available filter options.</li>
+        <li>The app filters the list to show only those menu items that are available at the current time.</li>
+        <li>The user browses through the list of currently open menu items.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Exception:</b>
+      <ol>
+        <li>If no items are open at the time of the search, the list is shown as empty with a message indicating no items are available.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Post-conditions:</b>
+      <ol>
+        <li>The user is able to view and select from a list of food items that are available for immediate purchase.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Alternative Flow(s):</b> N/A
+    </td>
+  </tr>
+</table>
+
 ## Instagram Account
 [@uviccovemenu](https://www.instagram.com/uviccovemenu/)
 
