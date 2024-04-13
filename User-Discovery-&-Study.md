@@ -17,54 +17,6 @@ Fourth-year student looking to share her recommendations with others and contrib
 
 ## Use-Cases
 
-- Devesh opens UHub and looks at the map of UVic
-- He is able to see the hours for each kiosk at COVE 
-- He is able to check what the menu is for lunch today 
-- He is also able to find out what vegetarian options are available, and what the daily soups being served at COVE are.
-
-### UC-1-1: Template
-
-<table>
-  <tr>
-    <td><b>Description:</b></td>
-  </tr>
-  <tr>
-    <td><b>Pre-conditions:</b></td>
-  </tr>
-  <tr>
-    <td>
-      <b>Main Flow:</b>
-      <ol>
-        <li>item</li>
-      </ol>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>Exception:</b>
-      <ol>
-        <li>item</li>
-      </ol>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>Post-conditions:</b>
-      <ol>
-        <li>item</li>
-      </ol>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>Alternative Flow(s):</b>
-      <ol>
-        <li>item</li>
-      </ol>
-    </td>
-  </tr>
-</table>
-
 ### UC-1-1: Secure Login Process
 
 <table>
