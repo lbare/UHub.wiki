@@ -1,8 +1,8 @@
 
-User Study:
+##User Study:
 After the 3rd milestone, we asked 8 users to use our app and observed them. We also asked them if they had any feedback for us.
 Out of the 8 users, 5 were UVic students and 3 were not. 6 users were in the age range 21-24 and 2 users were in the age range 50-55. While observing them, users were asked to complete a few tasks like looking for a particular menu, finding a gluten-free burger, like an item, and exploring the crowdsourcing feature. They were not given additional instructions about the tasks beforehand.
-User Feedback:
+##User Feedback:
 From our observations and the feedback provided, this is what we found:
 What they liked:
 1. They found the app very nice to use
@@ -16,9 +16,9 @@ What could be better:
 3. They wished there was an option to sort searches by price.
 4. When the server was not connected, the crowdsourcing feature did not update even after clicking the picture.
 
-During Milestone 2, we used two main initiatives to collect user feedback.
 
 ## Talking to students at Mystic Market
+During Milestone 2, we used two main initiatives to collect user feedback.
 Firstly, we went to talk to students eating lunch at Mystic Market to get their thoughts for the vision of our app and what they might think is useful when it comes to an app that centralizes key UVic resources and information.
 
 Here is some of the recurring feedback we received:
