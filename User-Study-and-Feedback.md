@@ -5,16 +5,16 @@ Out of the 8 users, 5 were UVic students and 3 were not. 6 users were in the age
 User Feedback:
 From our observations and the feedback provided, this is what we found:
 What they liked:
-1)     They found the app very nice to use
-2)     They found it really convenient that you can quickly look up all the food on campus
-3)     It allowed them to discover food options they did not know existed
-4)     They appreciated having the option to scroll through the vendors in the building using arrows.
-5)     They liked the feature to filter based on dietary requirements and building.
+1. They found the app very nice to use
+2. They found it really convenient that you can quickly look up all the food on campus
+3. It allowed them to discover food options they did not know existed
+4. They appreciated having the option to scroll through the vendors in the building using arrows.
+5. They liked the feature to filter based on dietary requirements and building.
 What could be better:
-1)     They wished they could search for all items on campus filtered by dietary tags but without having to search for a specific search term.
-2)     Users who were not UVIC students were a little confused about the crowdsourcing feature.
-3)     They wished there was an option to sort searches by price.
-4)     When the server was not connected, the crowdsourcing feature did not update even after clicking the picture.
+1. They wished they could search for all items on campus filtered by dietary tags but without having to search for a specific search term.
+2. Users who were not UVIC students were a little confused about the crowdsourcing feature.
+3. They wished there was an option to sort searches by price.
+4. When the server was not connected, the crowdsourcing feature did not update even after clicking the picture.
 
 During Milestone 2, we used two main initiatives to collect user feedback.
 
