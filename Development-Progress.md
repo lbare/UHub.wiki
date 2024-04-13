@@ -60,3 +60,34 @@ __Second UI Iteration:__
 <img src="https://github.com/lbare/UHub/assets/76759158/039735b5-093f-46b7-bd25-b94b776d4ba5" height="800">
 <img src="https://github.com/lbare/UHub/assets/76759158/0a111e6d-8907-4689-a27a-13e9f5684eb9" height="800">
 <img src="https://github.com/lbare/UHub/assets/76759158/4d6b8485-8aff-4adc-8b30-d5d19e0ccf20" height="800">
+
+## Milestone 3
+Milestone 3 - Release: https://github.com/lbare/UHub/releases/tag/v3.0.0
+
+### Features:
+User-facing Features:
+- Updated food vendor menus to display side dishes and size options.
+- Added the ability for users to submit a picture of the daily menu at various food vendor locations. These pictures are used to crowd-source information about the daily menu for other users to see.
+- Added the ability for users to 'like' menu items so others can see which food items are well liked by the community.
+- Added an optional account system. Upon entering a valid UVic email, you will receive a sign-in code in your inbox to enter in the app. You can still use the app without an account, but must sign in with a valid UVic email to like menu items. This allows us to verify that 'like' ratings come from real UVic students.
+- Added a 'Welcome Tour' feature which will guide new users through the app's key features.
+- Added a 'What's New' section which will show the latest new features every time there is a new update.
+- Added outlines to UVic buildings on the map that contain food vendors.
+- Various UI and usability improvements.
+
+Technical Features:
+- Implemented backend to store and analyze user submitted menu pictures to update daily menu data.
+- Implemented account system OTP login server.
+- Implemented backend and frontend for food item "like" service.
+- Database schema overhaul.
+- Various performance and caching improvements to reduce server requests.
+- Fixed Android build crashing issues.
+- Added Google Analytics to the Product Page to track app download counts.
+
+Below are a few screenshots that showcase the features present in the Milestone 3 version of the app.
+
+<img src="https://github.com/lbare/UHub/assets/76759158/250e6166-fb17-40ab-b2ac-d7622af5ebd7" height="800">
+<img src="https://github.com/lbare/UHub/assets/76759158/02a8a15c-a696-4fbf-9869-84648da66d6d" height="800">
+<img src="https://github.com/lbare/UHub/assets/76759158/1786f50e-fc5c-4a51-a9df-90ddcfac1ea3" height="800">
+<img src="https://github.com/lbare/UHub/assets/76759158/901df7e0-2ece-4f81-81d3-6cb645242c28" height="800">
+
